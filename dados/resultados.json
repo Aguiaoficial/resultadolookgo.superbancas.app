@@ -12,6 +12,283 @@
     "2026-12-16"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "7fc0b80d09f0030b00628cda70994d347395450c4de11b796d9f85e0617e1bbf",
-  "resultados": []
+  "revision": "0edcb3b77b8ad3c52e0fa9e3ae643aa4eb9837e6c2f310b4fb9bd3a7bcb48949",
+  "resultados": [
+    {
+      "id": "2026-12-22|11:20",
+      "date": "2026-12-22",
+      "time": "11:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "6229",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 2,
+          "number": "5307",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 3,
+          "number": "7522",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 4,
+          "number": "3113",
+          "group": 4,
+          "animal": "Borboleta"
+        },
+        {
+          "position": 5,
+          "number": "8867",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 6,
+          "number": "6573",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 7,
+          "number": "2351",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 8,
+          "number": "2021",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 9,
+          "number": "9723",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 10,
+          "number": "1706",
+          "group": 2,
+          "animal": "Águia"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "1038"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "057"
+        }
+      ],
+      "updatedAt": "2026-12-22T14:21:09-03:00",
+      "datetime": "2026-12-22T11:20:00-03:00",
+      "numeros": [
+        "6229",
+        "5307",
+        "7522",
+        "3113",
+        "8867",
+        "6573",
+        "2351",
+        "2021",
+        "9723",
+        "1706"
+      ]
+    },
+    {
+      "id": "2026-12-22|09:20",
+      "date": "2026-12-22",
+      "time": "09:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "4723",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 2,
+          "number": "5989",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 3,
+          "number": "6164",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 4,
+          "number": "9989",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 5,
+          "number": "0144",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 6,
+          "number": "4569",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 7,
+          "number": "7919",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 8,
+          "number": "2868",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 9,
+          "number": "3949",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 10,
+          "number": "6314",
+          "group": 4,
+          "animal": "Borboleta"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "7009"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "286"
+        }
+      ],
+      "updatedAt": "2026-12-22T14:21:09-03:00",
+      "datetime": "2026-12-22T09:20:00-03:00",
+      "numeros": [
+        "4723",
+        "5989",
+        "6164",
+        "9989",
+        "0144",
+        "4569",
+        "7919",
+        "2868",
+        "3949",
+        "6314"
+      ]
+    },
+    {
+      "id": "2026-12-22|07:20",
+      "date": "2026-12-22",
+      "time": "07:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "5551",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 2,
+          "number": "1570",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 3,
+          "number": "6932",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 4,
+          "number": "0265",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 5,
+          "number": "8832",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 6,
+          "number": "5160",
+          "group": 15,
+          "animal": "Jacaré"
+        },
+        {
+          "position": 7,
+          "number": "5592",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 8,
+          "number": "5736",
+          "group": 9,
+          "animal": "Cobra"
+        },
+        {
+          "position": 9,
+          "number": "1025",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 10,
+          "number": "0663",
+          "group": 16,
+          "animal": "Leão"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "3150"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "715"
+        }
+      ],
+      "updatedAt": "2026-12-22T14:21:09-03:00",
+      "datetime": "2026-12-22T07:20:00-03:00",
+      "numeros": [
+        "5551",
+        "1570",
+        "6932",
+        "0265",
+        "8832",
+        "5160",
+        "5592",
+        "5736",
+        "1025",
+        "0663"
+      ]
+    }
+  ]
 }
