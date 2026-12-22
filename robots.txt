@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://resultadolookgo.superbancas.app/sitemap.xml
