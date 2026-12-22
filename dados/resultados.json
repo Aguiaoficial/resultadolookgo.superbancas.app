@@ -12,7 +12,7 @@
     "2026-12-16"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "584544c45c8e160fb475f4488d97f291f130649b71b94cfd6b2b850cc7c51628",
+  "revision": "db2b1543b5858b5d08ecd4c34bcb38d87e1864a9cd0a5bc1a05c8ae33b456d17",
   "resultados": [
     {
       "id": "2026-12-22|18:20",
@@ -4244,6 +4244,742 @@
         "5379",
         "2254",
         "1099"
+      ]
+    },
+    {
+      "id": "2026-12-16|23:20",
+      "date": "2026-12-16",
+      "time": "23:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "3780",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 2,
+          "number": "5272",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 3,
+          "number": "2148",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 4,
+          "number": "6299",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 5,
+          "number": "4257",
+          "group": 15,
+          "animal": "Jacaré"
+        },
+        {
+          "position": 6,
+          "number": "3526",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 7,
+          "number": "7212",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 8,
+          "number": "8749",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 9,
+          "number": "0289",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 10,
+          "number": "1532",
+          "group": 8,
+          "animal": "Camelo"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "1756"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "928"
+        }
+      ],
+      "updatedAt": "2026-12-22T18:58:26-03:00",
+      "datetime": "2026-12-16T23:20:00-03:00",
+      "numeros": [
+        "3780",
+        "5272",
+        "2148",
+        "6299",
+        "4257",
+        "3526",
+        "7212",
+        "8749",
+        "0289",
+        "1532"
+      ]
+    },
+    {
+      "id": "2026-12-16|21:20",
+      "date": "2026-12-16",
+      "time": "21:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "1208",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 2,
+          "number": "3391",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 3,
+          "number": "9872",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 4,
+          "number": "2097",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 5,
+          "number": "4840",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 6,
+          "number": "1392",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 7,
+          "number": "2380",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 8,
+          "number": "0979",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 9,
+          "number": "8127",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 10,
+          "number": "4286",
+          "group": 22,
+          "animal": "Tigre"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "1408"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "096"
+        }
+      ],
+      "updatedAt": "2026-12-22T18:58:26-03:00",
+      "datetime": "2026-12-16T21:20:00-03:00",
+      "numeros": [
+        "1208",
+        "3391",
+        "9872",
+        "2097",
+        "4840",
+        "1392",
+        "2380",
+        "0979",
+        "8127",
+        "4286"
+      ]
+    },
+    {
+      "id": "2026-12-16|18:20",
+      "date": "2026-12-16",
+      "time": "18:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "6504",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 2,
+          "number": "6885",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 3,
+          "number": "8009",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 4,
+          "number": "0702",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 5,
+          "number": "4526",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 6,
+          "number": "6680",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 7,
+          "number": "5807",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 8,
+          "number": "0800",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 9,
+          "number": "4592",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 10,
+          "number": "4505",
+          "group": 2,
+          "animal": "Águia"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "6626"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "780"
+        }
+      ],
+      "updatedAt": "2026-12-22T18:58:26-03:00",
+      "datetime": "2026-12-16T18:20:00-03:00",
+      "numeros": [
+        "6504",
+        "6885",
+        "8009",
+        "0702",
+        "4526",
+        "6680",
+        "5807",
+        "0800",
+        "4592",
+        "4505"
+      ]
+    },
+    {
+      "id": "2026-12-16|16:20",
+      "date": "2026-12-16",
+      "time": "16:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "4350",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 2,
+          "number": "7143",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 3,
+          "number": "1227",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 4,
+          "number": "0665",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 5,
+          "number": "1065",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 6,
+          "number": "4710",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 7,
+          "number": "3126",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 8,
+          "number": "5426",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 9,
+          "number": "0375",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 10,
+          "number": "8087",
+          "group": 22,
+          "animal": "Tigre"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "4450"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "072"
+        }
+      ],
+      "updatedAt": "2026-12-22T18:58:26-03:00",
+      "datetime": "2026-12-16T16:20:00-03:00",
+      "numeros": [
+        "4350",
+        "7143",
+        "1227",
+        "0665",
+        "1065",
+        "4710",
+        "3126",
+        "5426",
+        "0375",
+        "8087"
+      ]
+    },
+    {
+      "id": "2026-12-16|14:20",
+      "date": "2026-12-16",
+      "time": "14:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "3047",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 2,
+          "number": "5679",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 3,
+          "number": "0383",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 4,
+          "number": "9256",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 5,
+          "number": "1852",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 6,
+          "number": "3509",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 7,
+          "number": "0632",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 8,
+          "number": "4785",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 9,
+          "number": "7936",
+          "group": 9,
+          "animal": "Cobra"
+        },
+        {
+          "position": 10,
+          "number": "7079",
+          "group": 20,
+          "animal": "Peru"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "0217"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "303"
+        }
+      ],
+      "updatedAt": "2026-12-22T18:58:26-03:00",
+      "datetime": "2026-12-16T14:20:00-03:00",
+      "numeros": [
+        "3047",
+        "5679",
+        "0383",
+        "9256",
+        "1852",
+        "3509",
+        "0632",
+        "4785",
+        "7936",
+        "7079"
+      ]
+    },
+    {
+      "id": "2026-12-16|11:20",
+      "date": "2026-12-16",
+      "time": "11:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "6123",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 2,
+          "number": "1573",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 3,
+          "number": "2130",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 4,
+          "number": "1813",
+          "group": 4,
+          "animal": "Borboleta"
+        },
+        {
+          "position": 5,
+          "number": "3201",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 6,
+          "number": "6121",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 7,
+          "number": "1518",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 8,
+          "number": "2731",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 9,
+          "number": "3303",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 10,
+          "number": "8513",
+          "group": 4,
+          "animal": "Borboleta"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "4840"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "631"
+        }
+      ],
+      "updatedAt": "2026-12-22T18:58:26-03:00",
+      "datetime": "2026-12-16T11:20:00-03:00",
+      "numeros": [
+        "6123",
+        "1573",
+        "2130",
+        "1813",
+        "3201",
+        "6121",
+        "1518",
+        "2731",
+        "3303",
+        "8513"
+      ]
+    },
+    {
+      "id": "2026-12-16|09:20",
+      "date": "2026-12-16",
+      "time": "09:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "6252",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 2,
+          "number": "4002",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 3,
+          "number": "4017",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 4,
+          "number": "6556",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 5,
+          "number": "0875",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 6,
+          "number": "6446",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 7,
+          "number": "2005",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 8,
+          "number": "5015",
+          "group": 4,
+          "animal": "Borboleta"
+        },
+        {
+          "position": 9,
+          "number": "2276",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 10,
+          "number": "7444",
+          "group": 11,
+          "animal": "Cavalo"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "1702"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "020"
+        }
+      ],
+      "updatedAt": "2026-12-22T18:58:26-03:00",
+      "datetime": "2026-12-16T09:20:00-03:00",
+      "numeros": [
+        "6252",
+        "4002",
+        "4017",
+        "6556",
+        "0875",
+        "6446",
+        "2005",
+        "5015",
+        "2276",
+        "7444"
+      ]
+    },
+    {
+      "id": "2026-12-16|07:20",
+      "date": "2026-12-16",
+      "time": "07:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "5579",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 2,
+          "number": "9491",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 3,
+          "number": "3961",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 4,
+          "number": "8848",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 5,
+          "number": "2890",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 6,
+          "number": "5938",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 7,
+          "number": "5498",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 8,
+          "number": "7964",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 9,
+          "number": "9118",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 10,
+          "number": "9287",
+          "group": 22,
+          "animal": "Tigre"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "0769"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "950"
+        }
+      ],
+      "updatedAt": "2026-12-22T18:58:27-03:00",
+      "datetime": "2026-12-16T07:20:00-03:00",
+      "numeros": [
+        "5579",
+        "9491",
+        "3961",
+        "8848",
+        "2890",
+        "5938",
+        "5498",
+        "7964",
+        "9118",
+        "9287"
       ]
     }
   ]
