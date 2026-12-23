@@ -12,7 +12,7 @@
     "2026-12-17"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "b28488b6fff81b4fddc70f59c30e03f20d8a3c96cea1f7160499035b7e285e4f",
+  "revision": "859aa63c9c9b3172c77ac14063b7edb5a92b7759a4edc0ec5ddda3a38ef9d97d",
   "resultados": [
     {
       "id": "2026-12-23|07:20",
@@ -81,17 +81,8 @@
           "animal": "Camelo"
         }
       ],
-      "extras": [
-        {
-          "label": "Soma",
-          "number": "3820"
-        },
-        {
-          "label": "Multiplicação",
-          "number": "274"
-        }
-      ],
-      "updatedAt": "2026-12-23T08:27:59-03:00",
+      "extras": [],
+      "updatedAt": "2026-12-23T09:12:57-03:00",
       "datetime": "2026-12-23T07:20:00-03:00",
       "numeros": [
         "4115",
