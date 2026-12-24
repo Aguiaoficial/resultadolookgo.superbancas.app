@@ -12,7 +12,7 @@
     "2026-12-18"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "ddf8ee6584f935cb1d31d9ff2c7de5258f8d3f267d73970be7045d574d774de5",
+  "revision": "14400e5a901350cc66795255c8c38b63fa811a201dbe20be004249443ad96379",
   "resultados": [
     {
       "id": "2026-12-24|18:20",
@@ -49,6 +49,36 @@
           "number": "5897",
           "group": 25,
           "animal": "Vaca"
+        },
+        {
+          "position": 6,
+          "number": "4044",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 7,
+          "number": "2400",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 8,
+          "number": "3767",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 9,
+          "number": "2728",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 10,
+          "number": "1685",
+          "group": 22,
+          "animal": "Tigre"
         }
       ],
       "extras": [
@@ -61,14 +91,19 @@
           "number": "018"
         }
       ],
-      "updatedAt": "2026-12-24T18:27:56-03:00",
+      "updatedAt": "2026-12-24T18:32:55-03:00",
       "datetime": "2026-12-24T18:20:00-03:00",
       "numeros": [
         "4232",
         "0477",
         "4062",
         "4078",
-        "5897"
+        "5897",
+        "4044",
+        "2400",
+        "3767",
+        "2728",
+        "1685"
       ]
     },
     {
