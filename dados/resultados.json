@@ -12,7 +12,7 @@
     "2026-12-18"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "14400e5a901350cc66795255c8c38b63fa811a201dbe20be004249443ad96379",
+  "revision": "f70a79bd287955ccb7d52070afeb7b22c6824c0ef3fdcd048f4a143d445ae630",
   "resultados": [
     {
       "id": "2026-12-24|18:20",
@@ -633,17 +633,8 @@
           "animal": "Cavalo"
         }
       ],
-      "extras": [
-        {
-          "label": "Soma",
-          "number": "0570"
-        },
-        {
-          "label": "Multiplicação",
-          "number": "625"
-        }
-      ],
-      "updatedAt": "2026-12-24T06:58:21-03:00",
+      "extras": [],
+      "updatedAt": "2026-12-24T18:58:26-03:00",
       "datetime": "2026-12-23T23:20:00-03:00",
       "numeros": [
         "2019",
