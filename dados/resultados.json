@@ -12,8 +12,100 @@
     "2026-12-19"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "68e3ee35b417f35844adf0b44ab8eae6fb1d2a3bb9c0e9d9697e65251e7b7af4",
+  "revision": "b4f703d91dc568cef87eb1247759fe0203606891ea0b3365eee3af51d06bc431",
   "resultados": [
+    {
+      "id": "2026-12-25|14:20",
+      "date": "2026-12-25",
+      "time": "14:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "2740",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 2,
+          "number": "9744",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 3,
+          "number": "4422",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 4,
+          "number": "1249",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 5,
+          "number": "1828",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 6,
+          "number": "2941",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 7,
+          "number": "7742",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 8,
+          "number": "4424",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 9,
+          "number": "0429",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 10,
+          "number": "5519",
+          "group": 5,
+          "animal": "Cachorro"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "9983"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "698"
+        }
+      ],
+      "updatedAt": "2026-12-25T14:27:56-03:00",
+      "datetime": "2026-12-25T14:20:00-03:00",
+      "numeros": [
+        "2740",
+        "9744",
+        "4422",
+        "1249",
+        "1828",
+        "2941",
+        "7742",
+        "4424",
+        "0429",
+        "5519"
+      ]
+    },
     {
       "id": "2026-12-25|11:20",
       "date": "2026-12-25",
