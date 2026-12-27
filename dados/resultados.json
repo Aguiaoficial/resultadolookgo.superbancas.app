@@ -12,8 +12,91 @@
     "2026-12-21"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "f24f1077c33c87980e00a598357f53e24fe03c41eaf7466eca3ff77bb1a4a8a6",
+  "revision": "c2602d016f14ff47a16a369f4d334828f55e6b6f8e14a8b9a8f062596bcffd30",
   "resultados": [
+    {
+      "id": "2026-12-27|16:20",
+      "date": "2026-12-27",
+      "time": "16:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "3353",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 2,
+          "number": "2143",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 3,
+          "number": "6146",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 4,
+          "number": "3603",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 5,
+          "number": "4523",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 6,
+          "number": "3263",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 7,
+          "number": "3116",
+          "group": 4,
+          "animal": "Borboleta"
+        },
+        {
+          "position": 8,
+          "number": "5440",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 9,
+          "number": "3363",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 10,
+          "number": "4950",
+          "group": 13,
+          "animal": "Galo"
+        }
+      ],
+      "extras": [],
+      "updatedAt": "2026-12-27T16:27:56-03:00",
+      "datetime": "2026-12-27T16:20:00-03:00",
+      "numeros": [
+        "3353",
+        "2143",
+        "6146",
+        "3603",
+        "4523",
+        "3263",
+        "3116",
+        "5440",
+        "3363",
+        "4950"
+      ]
+    },
     {
       "id": "2026-12-27|14:20",
       "date": "2026-12-27",
