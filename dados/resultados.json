@@ -12,7 +12,7 @@
     "2026-12-21"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "1eefd873e8155a36cc17011dbf69c30b4ccd5cb2b005f388340178e450b39702",
+  "revision": "195c455cff3126f0ee1f8b72ddd292a98d7dbaca417e4ccefccb6d36175889dc",
   "resultados": [
     {
       "id": "2026-12-27|16:20",
@@ -81,8 +81,17 @@
           "animal": "Galo"
         }
       ],
-      "extras": [],
-      "updatedAt": "2026-12-27T17:42:56-03:00",
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "9768"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "185"
+        }
+      ],
+      "updatedAt": "2026-12-27T17:47:56-03:00",
       "datetime": "2026-12-27T16:20:00-03:00",
       "numeros": [
         "3353",
