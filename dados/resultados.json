@@ -12,7 +12,7 @@
     "2026-12-23"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "373256f81dca9ae126286ec7121a27825deaa3d99a13c00bf4866a76a0728736",
+  "revision": "130e08363af04ddc4566a929966d97f6299ed6d649951ef0fdc155f897bed22e",
   "resultados": [
     {
       "id": "2026-12-29|09:20",
@@ -49,6 +49,36 @@
           "number": "0297",
           "group": 25,
           "animal": "Vaca"
+        },
+        {
+          "position": 6,
+          "number": "8246",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 7,
+          "number": "0963",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 8,
+          "number": "9491",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 9,
+          "number": "2185",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 10,
+          "number": "3228",
+          "group": 7,
+          "animal": "Carneiro"
         }
       ],
       "extras": [
@@ -61,14 +91,19 @@
           "number": "798"
         }
       ],
-      "updatedAt": "2026-12-29T09:27:58-03:00",
+      "updatedAt": "2026-12-29T09:48:01-03:00",
       "datetime": "2026-12-29T09:20:00-03:00",
       "numeros": [
         "8092",
         "2941",
         "4698",
         "6315",
-        "0297"
+        "0297",
+        "8246",
+        "0963",
+        "9491",
+        "2185",
+        "3228"
       ]
     },
     {
