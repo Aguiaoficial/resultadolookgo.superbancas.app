@@ -12,7 +12,7 @@
     "2026-12-24"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "ea21007e39bd10ceea0fdc2dd9ff13d277b2942491ab3c98efff6a6d875b5236",
+  "revision": "6921f3901b58457a26d4e3478e4c5a01172be1a97a3c0d498c318ddd9c2e764b",
   "resultados": [
     {
       "id": "2026-12-30|18:20",
@@ -49,6 +49,36 @@
           "number": "1151",
           "group": 13,
           "animal": "Galo"
+        },
+        {
+          "position": 6,
+          "number": "5545",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 7,
+          "number": "8783",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 8,
+          "number": "9309",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 9,
+          "number": "4878",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 10,
+          "number": "1503",
+          "group": 1,
+          "animal": "Avestruz"
         }
       ],
       "extras": [
@@ -61,14 +91,19 @@
           "number": "819"
         }
       ],
-      "updatedAt": "2026-12-30T18:27:57-03:00",
+      "updatedAt": "2026-12-30T18:42:58-03:00",
       "datetime": "2026-12-30T18:20:00-03:00",
       "numeros": [
         "5894",
         "5738",
         "4807",
         "5398",
-        "1151"
+        "1151",
+        "5545",
+        "8783",
+        "9309",
+        "4878",
+        "1503"
       ]
     },
     {
