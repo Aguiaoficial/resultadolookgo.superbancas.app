@@ -12,8 +12,65 @@
     "2026-12-24"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "bc13cb6912d99c27351031a56413c76702ced8ac9670f80686fa0b298a045315",
+  "revision": "ea21007e39bd10ceea0fdc2dd9ff13d277b2942491ab3c98efff6a6d875b5236",
   "resultados": [
+    {
+      "id": "2026-12-30|18:20",
+      "date": "2026-12-30",
+      "time": "18:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "5894",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 2,
+          "number": "5738",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 3,
+          "number": "4807",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 4,
+          "number": "5398",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 5,
+          "number": "1151",
+          "group": 13,
+          "animal": "Galo"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "2988"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "819"
+        }
+      ],
+      "updatedAt": "2026-12-30T18:27:57-03:00",
+      "datetime": "2026-12-30T18:20:00-03:00",
+      "numeros": [
+        "5894",
+        "5738",
+        "4807",
+        "5398",
+        "1151"
+      ]
+    },
     {
       "id": "2026-12-30|16:20",
       "date": "2026-12-30",
