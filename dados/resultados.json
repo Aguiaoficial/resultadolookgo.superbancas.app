@@ -12,8 +12,65 @@
     "2026-12-24"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "df36e463a8f61c81a28eecf027d78711e7d4c597e719383108ca5add22967338",
+  "revision": "fdd2f4a3a075403bb059aa80c3b143f3a47a432168de8eef9a9453c6d55f344b",
   "resultados": [
+    {
+      "id": "2026-12-30|16:20",
+      "date": "2026-12-30",
+      "time": "16:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "6277",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 2,
+          "number": "6570",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 3,
+          "number": "9847",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 4,
+          "number": "7587",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 5,
+          "number": "6753",
+          "group": 14,
+          "animal": "Gato"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "7034"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "239"
+        }
+      ],
+      "updatedAt": "2026-12-30T16:27:56-03:00",
+      "datetime": "2026-12-30T16:20:00-03:00",
+      "numeros": [
+        "6277",
+        "6570",
+        "9847",
+        "7587",
+        "6753"
+      ]
+    },
     {
       "id": "2026-12-30|14:20",
       "date": "2026-12-30",
