@@ -12,8 +12,65 @@
     "2026-12-27"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "9d669a2c87e6a618a01c6bff10680026c5f3b663144fd70020ae129d2e4f2c48",
+  "revision": "c49a3b8cd2462279aeb0640fb71bc46f81da0467a67f475fd5f2e12e84a83e82",
   "resultados": [
+    {
+      "id": "2027-01-02|11:20",
+      "date": "2027-01-02",
+      "time": "11:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "7933",
+          "group": 9,
+          "animal": "Cobra"
+        },
+        {
+          "position": 2,
+          "number": "2456",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 3,
+          "number": "8434",
+          "group": 9,
+          "animal": "Cobra"
+        },
+        {
+          "position": 4,
+          "number": "2517",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 5,
+          "number": "7258",
+          "group": 15,
+          "animal": "Jacaré"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "8598"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "483"
+        }
+      ],
+      "updatedAt": "2027-01-02T11:27:56-03:00",
+      "datetime": "2027-01-02T11:20:00-03:00",
+      "numeros": [
+        "7933",
+        "2456",
+        "8434",
+        "2517",
+        "7258"
+      ]
+    },
     {
       "id": "2027-01-02|09:20",
       "date": "2027-01-02",
