@@ -12,7 +12,7 @@
     "2026-12-27"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "c49a3b8cd2462279aeb0640fb71bc46f81da0467a67f475fd5f2e12e84a83e82",
+  "revision": "4b575ab967a86454f9e12dd3aaa2c6996e2abc32bd79fc3d43c890acee6ac999",
   "resultados": [
     {
       "id": "2027-01-02|11:20",
@@ -49,6 +49,36 @@
           "number": "7258",
           "group": 15,
           "animal": "Jacaré"
+        },
+        {
+          "position": 6,
+          "number": "7282",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 7,
+          "number": "9445",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 8,
+          "number": "3531",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 9,
+          "number": "3647",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 10,
+          "number": "2503",
+          "group": 1,
+          "animal": "Avestruz"
         }
       ],
       "extras": [
@@ -61,14 +91,19 @@
           "number": "483"
         }
       ],
-      "updatedAt": "2027-01-02T11:27:56-03:00",
+      "updatedAt": "2027-01-02T11:32:57-03:00",
       "datetime": "2027-01-02T11:20:00-03:00",
       "numeros": [
         "7933",
         "2456",
         "8434",
         "2517",
-        "7258"
+        "7258",
+        "7282",
+        "9445",
+        "3531",
+        "3647",
+        "2503"
       ]
     },
     {
