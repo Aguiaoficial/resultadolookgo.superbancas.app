@@ -12,8 +12,100 @@
     "2026-12-27"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "9d004ca4a963ff9dc14020145d59979ce6d450fbe7ed3495ffadd93c44887881",
+  "revision": "9d669a2c87e6a618a01c6bff10680026c5f3b663144fd70020ae129d2e4f2c48",
   "resultados": [
+    {
+      "id": "2027-01-02|09:20",
+      "date": "2027-01-02",
+      "time": "09:20",
+      "name": "LOOK GOIÁS",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "5562",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 2,
+          "number": "0383",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 3,
+          "number": "4524",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 4,
+          "number": "0725",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 5,
+          "number": "0158",
+          "group": 15,
+          "animal": "Jacaré"
+        },
+        {
+          "position": 6,
+          "number": "5040",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 7,
+          "number": "5357",
+          "group": 15,
+          "animal": "Jacaré"
+        },
+        {
+          "position": 8,
+          "number": "6822",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 9,
+          "number": "2345",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 10,
+          "number": "0916",
+          "group": 4,
+          "animal": "Borboleta"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "1352"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "130"
+        }
+      ],
+      "updatedAt": "2027-01-02T09:27:56-03:00",
+      "datetime": "2027-01-02T09:20:00-03:00",
+      "numeros": [
+        "5562",
+        "0383",
+        "4524",
+        "0725",
+        "0158",
+        "5040",
+        "5357",
+        "6822",
+        "2345",
+        "0916"
+      ]
+    },
     {
       "id": "2027-01-02|07:20",
       "date": "2027-01-02",
